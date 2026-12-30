@@ -67,4 +67,6 @@ The analysis identifies potential retail supply gaps based on the available busi
 OpenStreetMap contributors: https://www.openstreetmap.org/copyright
 
 ## Author
-MSc Data Science Student
+
+**Yohannis Abebe**  
+Data Science Student, AASTU (MSc)
