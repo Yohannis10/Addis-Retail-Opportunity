@@ -1,0 +1,3 @@
+Model,Clusters,Silhouette,Davies_Bouldin,Calinski_Harabasz
+K-Means,5,0.4291,0.7253,1256.1693
+DBSCAN,2,0.5045,0.3993,66.5276

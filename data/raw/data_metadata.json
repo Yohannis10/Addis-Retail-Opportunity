@@ -1,0 +1,14 @@
+{
+    "project": "Addis Ababa Retail Location Opportunity Analysis",
+    "data_source": "OpenStreetMap",
+    "collection_date": "2026-12-29T16:18:54.703487+03:00",
+    "location": "Addis Ababa, Ethiopia",
+    "number_of_records": 1497,
+    "number_of_columns": 144,
+    "license": "Open Database License (ODbL)",
+    "attribution": "\u00a9 OpenStreetMap contributors",
+    "collection_method": "OSMnx features_from_place",
+    "osm_tags": {
+        "shop": true
+    }
+}

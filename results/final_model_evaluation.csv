@@ -1,0 +1,3 @@
+Model,Number_of_Clusters,Silhouette_Score,Davies_Bouldin_Index,Calinski_Harabasz_Score
+K-Means,5,0.4291,0.7253,1256.1693
+DBSCAN,2,0.5045,0.3993,66.5276
